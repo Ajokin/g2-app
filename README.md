@@ -1,0 +1,58 @@
+# G2 travel
+
+The finished build of a miniapp for the free [Mentra app](https://mentraglass.com). On smart glasses it shows live Japanese to English, turns what you say in English into Japanese to read aloud, leads you there on foot and by train, keeps your trip plan and your notes, and teaches you Japanese. It also puts Tagalog and simple Visaya into English.
+
+Tap the right ear to see in English what people say in Japanese, and again to stop. While the app waits for “Jarvis”, that covers the eight seconds before the tap too. Tap the left ear to say something in English and read it aloud in Japanese. After either tap it hears both languages, and switches between them by itself. Say “Jarvis” for everything else, such as:
+
+- “Jarvis, get me to Shibuya”: the way on foot and by train, with the line, the stops that are left, and a soft ring before yours. “Jarvis, turn off navigation” ends it
+- “Jarvis, nearest convenience store”, “find a restroom” or “I need cash”: also without internet
+- “Jarvis, how long does it take to get to Shibuya?”, and then “take me there”
+- “Jarvis, what did they say?”: the last 15 seconds in English
+- “Jarvis, how do I ask for the check?”: the sentence to read aloud
+- “Jarvis, translate English to Japanese”: all of your English comes in Japanese to read aloud, without a tap
+- “Jarvis, translate Tagalog” or “translate Visaya”
+- “Jarvis, what can I say to a bartender?”: sentences to read aloud
+- “Jarvis, what's next today?”, “when do we have to leave?” or “where are we staying?”: at once, from your trip plan. When it's time to leave, the lens says so by itself
+- “Jarvis, move dinner to 8”, “add golf on Friday at 10 to my plan” or “our hotel is the Hotel Kaga until Friday” changes the plan, and “undo” takes it back
+- “Jarvis, tell the driver to take us to the hotel”: its Japanese name to read aloud, and the address to show
+- “Jarvis, call 911” or “there's been an accident”: the sentence to say, and the numbers for Japan. You make the call yourself
+- “Jarvis, ask her where she's from” or “tell the driver to turn left”: the sentence itself, to read aloud
+- “Jarvis, what time is it at home?”, “split 12,400 yen three ways”, “how far is 800 meters?” or “when is sunset?”: at once, also without internet
+- “Jarvis, remember our locker is number 214”
+- “Jarvis, remind me at 5 to call the hotel”
+- “Jarvis, write that down”: what somebody just said, as a note
+- “Jarvis, what was that place they told us about this morning?”: from what was said while the glasses translated
+- “Jarvis, say it for me”, and the phone speaks the Japanese on the lens. “Say it slower” is for saying it after the phone
+- “Jarvis, ring my phone”, until you say “found it”
+- “Jarvis, start my speech”: a text of your own, which goes on as you read it aloud
+- “Jarvis, lower screen”, “raise screen”, “move it left” or “back to normal”, and the text goes where you can read it
+- “Jarvis, teach me Japanese”, “Jarvis, interview me” for what everybody will ask you, or “Jarvis, pretend you're a bartender” for a talk to practice. “Quiz me without talking” is for the plane
+- “Jarvis, what have you cost me?”: what Claude and Soniox took, by day
+
+The name can come last too: “Stop, Jarvis!” And an order can have other words than these, or come with a second one: “Jarvis, stop translating and take me to Shibuya.” What the app doesn't know, Claude reads.
+
+A menu, a food label or a sign: press “Read a photo” on the phone's page and take a picture. It comes in English there and on the glasses, with a warning when peanuts are on it. No warning doesn't mean that there are none. Claude reads the photo with your key, and the app doesn't keep it.
+
+Nothing needs a tap. “Jarvis, translate” starts the translation, “Jarvis, next” turns the replies and pages, “Jarvis, got it” clears a peanut warning, and “Jarvis, stop” ends what is on. Under “Set up”, a quick tilt of the head can count as a tap too.
+
+The places in your plan are looked up ahead of time on the map services below, so that directions there start at once, also without internet. When no map knows one, Claude looks for its address on the web once, with your key.
+
+What the glasses translate stays on the phone as text, so that you can ask about it later. Claude gets the part that a question is about, with your key. Under “What was said” you can read it, delete it, or switch that off.
+
+Two listen for the name, also while it translates: Mentra's English model on the phone, and, while somebody talks near the glasses, Soniox with your key. If nobody can hear it, the lens says so. A switch under “Set up” leaves Soniox out of it.
+
+For Visaya, Google's Gemini can listen in place of Soniox, which doesn't know that language. It only does with a Google key of yours, and only while you translate Visaya.
+
+While nothing else is on the lens, look up to see the time, the weather and what is next today. About a minute after the glasses come off, it stops listening in Japanese until they are back on. When the glasses are out of reach, the phone's page says when and where it last had them.
+
+On slow internet the sound goes out in less data, down to a sixth. To find out whether Soniox understands that, the app sends it a sentence once more in both ways, at most three times.
+
+When nothing comes through for a few seconds, the app asks servers of Apple and Mentra whether there is internet, and the lens says when there is none. Common travel sentences then still come out in Japanese, even with the phone locked. For the rest, and for Japanese into English, the iPhone translates by itself. Under “Without internet”, load the 167 MB for that once, on Wi-Fi.
+
+[Install it](https://apps.mentraglass.com/open?url=https%3A%2F%2Fraw.githubusercontent.com%2FAjokin%2Fg2-app%2Fmain%2F) on a phone that has the Mentra app. It asks for your own API keys and keeps them on the phone. Twice an hour the app looks here for a newer version, and says so on the lens when there is one.
+
+It can miss or mishear words, including the names of foods. Never take it as a sign that something is safe to eat.
+
+Maps © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), © Mapbox, and Google Maps. Train data: [TrainLCD StationAPI](https://github.com/TrainLCD/StationAPI), MIT license, Copyright (c) 2019 TinyKitten. Addresses in Japanese: Geospatial Information Authority of Japan (国土地理院). Shops and ATMs without internet: [Overture Maps](https://overturemaps.org/), with places from Meta, Microsoft, AllThePlaces, PinMeTo, Uberall and Foursquare, Copyright 2024 Foursquare Labs, Inc. Weather data by [Open-Meteo.com](https://open-meteo.com/). Exchange rate by [Frankfurter](https://frankfurter.dev/). Japanese voices: VOICEVOX:四国めたん and VOICEVOX:玄野武宏. Readings of the characters: [KANJIDIC2](https://www.edrdg.org/edrdg/licence.html), © Electronic Dictionary Research and Development Group, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The Japanese coach learned to tell sounds apart from the recordings of [FLEURS](https://huggingface.co/datasets/google/fleurs), [LibriTTS-R](https://www.openslr.org/141/), [Speech Commands](https://huggingface.co/datasets/google/speech_commands) and the [Multilingual Spoken Words Corpus](https://huggingface.co/datasets/MLCommons/ml_spoken_words), all [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+Without internet, speech is recognized with [ReazonSpeech](https://huggingface.co/reazon-research/reazonspeech-k2-v2-ja-en) (Apache 2.0) and [Silero VAD](https://github.com/snakers4/silero-vad) (MIT), and translated with the [models of Firefox](https://github.com/mozilla/translations) by Mozilla (MPL 2.0), all running in [ONNX Runtime](https://github.com/microsoft/onnxruntime) (MIT). The app loads them from their makers' own servers. How Japanese words are read comes from [IPADIC](https://github.com/taku910/mecab), shortened. Its notice is in the app's `offline.js`.

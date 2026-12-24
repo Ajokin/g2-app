@@ -1,0 +1,45 @@
+{
+  "packageName": "com.githubusercontent.raw.ajokin.g2travel",
+  "version": "0.13.0",
+  "minHostVersion": "3.5.0",
+  "name": "G2 travel",
+  "description": "Live Japanese to English on the glasses, a peanut warning, what you want to say in Japanese to read aloud, walking directions, and your trip plan.",
+  "type": "standard",
+  "entry": {
+    "background": "background/index.js",
+    "ui": "ui/index.html"
+  },
+  "permissions": [
+    {
+      "type": "MICROPHONE",
+      "description": "Hears the people around you, to translate them, and you, when you ask for something"
+    },
+    {
+      "type": "LOCATION",
+      "required": false,
+      "description": "Walking directions, the weather, and the address when you ask where you are"
+    },
+    {
+      "type": "BACKGROUND_LOCATION",
+      "required": false,
+      "description": "Walking directions while the phone is in your pocket"
+    }
+  ],
+  "hardwareRequirements": [
+    {
+      "type": "DISPLAY",
+      "level": "OPTIONAL",
+      "description": "Shows the English. Without glasses it is on the phone"
+    },
+    {
+      "type": "MICROPHONE",
+      "level": "REQUIRED",
+      "description": "Hears the people around you"
+    }
+  ],
+  "icon": "icon.png",
+  "bundle": {
+    "url": "g2-travel-0.13.0-d1e62a1-0db9c645.zip",
+    "sha256": "0db9c6454e8ee0604af3c777dd1e41e61629bbb3f78e281efaf9a79d7dc2e55c"
+  }
+}
