@@ -7,15 +7,16 @@ Tap the right ear to see in English what people say in Japanese, and again to st
 - “Jarvis, get me to Shibuya”: the way on foot and by train, with the line, the stops that are left, and a soft ring before yours. “Jarvis, turn off navigation” ends it
 - “Jarvis, nearest convenience store”, “find a restroom” or “I need cash”: also without internet
 - “Jarvis, how long does it take to get to Shibuya?”, and then “take me there”
+- “Jarvis, what's around here?”, and then “take me to number two”
 - “Jarvis, what did they say?”: the last 15 seconds in English
 - “Jarvis, how do I ask for the check?”: the sentence to read aloud
-- “Jarvis, translate English to Japanese”: all of your English comes in Japanese to read aloud, without a tap
+- “Jarvis, translate”: what the glasses hear, in both languages, and “translate for the next hour” is the same. “Translate English to Japanese”: all of your English comes in Japanese to read aloud, without a tap
 - “Jarvis, translate Tagalog” or “translate Visaya”
 - “Jarvis, what can I say to a bartender?”: sentences to read aloud
-- “Jarvis, what's next today?”, “when do we have to leave?” or “where are we staying?”: at once, from your trip plan. When it's time to leave, the lens says so by itself
+- “Jarvis, what's next today?”, “when do we have to leave?” or “where are we staying?”: at once, from your trip plan. When it's time to leave, the lens says so by itself. On the plane, “how long until we land?”
 - “Jarvis, move dinner to 8”, “add golf on Friday at 10 to my plan” or “our hotel is the Hotel Kaga until Friday” changes the plan, and “undo” takes it back
-- “Jarvis, tell the driver to take us to the hotel”: its Japanese name to read aloud, and the address to show
-- “Jarvis, call 911” or “there's been an accident”: the sentence to say, and the numbers for Japan. You make the call yourself
+- “Jarvis, tell the driver to take us to the hotel”: its Japanese name to read aloud, and the address to show. “Say it for me” reads it out loud
+- “Jarvis, call 911”, “he's having an allergic reaction”, “how do I use the EpiPen?”, “he's choking” or “there's a tsunami warning”: what to do, the sentence to say, and the numbers for Japan, also without internet. You make the call yourself
 - “Jarvis, ask her where she's from” or “tell the driver to turn left”: the sentence itself, to read aloud
 - “Jarvis, what time is it at home?”, “split 12,400 yen three ways”, “how far is 800 meters?” or “when is sunset?”: at once, also without internet
 - “Jarvis, remember our locker is number 214”
@@ -31,7 +32,7 @@ Tap the right ear to see in English what people say in Japanese, and again to st
 
 The name can come last too: “Stop, Jarvis!” And an order can have other words than these, or come with a second one: “Jarvis, stop translating and take me to Shibuya.” What the app doesn't know, Claude reads.
 
-A menu, a food label or a sign: press “Read a photo” on the phone's page and take a picture. It comes in English there and on the glasses, with a warning when peanuts are on it. No warning doesn't mean that there are none. Claude reads the photo with your key, and the app doesn't keep it.
+The glasses have no camera. For a menu, a food label or a sign, press “Read a photo” on the phone's page and take a picture. It comes in English there and on the glasses, with a warning when peanuts are on it. No warning doesn't mean that there are none. Claude reads the photo with your key, and the app doesn't keep it.
 
 Nothing needs a tap. “Jarvis, translate” starts the translation, “Jarvis, next” turns the replies and pages, “Jarvis, got it” clears a peanut warning, and “Jarvis, stop” ends what is on. Under “Set up”, a quick tilt of the head can count as a tap too.
 
@@ -50,6 +51,8 @@ On slow internet the sound goes out in less data, down to a sixth. To find out w
 When nothing comes through for a few seconds, the app asks servers of Apple and Mentra whether there is internet, and the lens says when there is none. Common travel sentences then still come out in Japanese, even with the phone locked. For the rest, and for Japanese into English, the iPhone translates by itself. Under “Without internet”, load the 167 MB for that once, on Wi-Fi.
 
 [Install it](https://apps.mentraglass.com/open?url=https%3A%2F%2Fraw.githubusercontent.com%2FAjokin%2Fg2-app%2Fmain%2F) on a phone that has the Mentra app. It asks for your own API keys and keeps them on the phone. Twice an hour the app looks here for a newer version, and says so on the lens when there is one.
+
+The voices of the Japanese lessons are the files in `voices`. The phone fetches them once, about 20 MB, in quiet moments after the first start, and the lessons then work without internet too. Files of older versions stay here for phones that still run one.
 
 It can miss or mishear words, including the names of foods. Never take it as a sign that something is safe to eat.
 
