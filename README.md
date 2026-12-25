@@ -5,7 +5,9 @@ The finished build of a miniapp for the free [Mentra app](https://mentraglass.co
 Tap the right ear to see in English what people say in Japanese, and again to stop. While the app waits for “Jarvis”, that covers the eight seconds before the tap too. Tap the left ear to say something in English and read it aloud in Japanese. After either tap it hears both languages, and switches between them by itself. Say “Jarvis” for everything else, such as:
 
 - “Jarvis, get me to Shibuya”: the way on foot and by train, with the line, the stops that are left, and a soft ring before yours. “Jarvis, turn off navigation” ends it
-- “Jarvis, nearest convenience store”, “find a restroom” or “I need cash”: also without internet
+- “Jarvis, nearest convenience store”, “find a restroom”, “I need cash” or “where can I buy an umbrella?”: also without internet
+- “Jarvis, when's the last train?” or “what station is this?”
+- “Jarvis, how does Suica work?”, “how do I pay on the bus?” or “do I tip here?”: at once, also without internet
 - “Jarvis, how long does it take to get to Shibuya?”, and then “take me there”
 - “Jarvis, what's around here?”, and then “take me to number two”
 - “Jarvis, what did they say?”: the last 15 seconds in English
@@ -27,14 +29,14 @@ Tap the right ear to see in English what people say in Japanese, and again to st
 - “Jarvis, ring my phone”, until you say “found it”
 - “Jarvis, start my speech”: a text of your own, which goes on as you read it aloud
 - “Jarvis, lower screen”, “raise screen”, “move it left” or “back to normal”, and the text goes where you can read it
-- “Jarvis, teach me Japanese”, “Jarvis, interview me” for what everybody will ask you, or “Jarvis, pretend you're a bartender” for a talk to practice. “Quiz me without talking” is for the plane
+- “Jarvis, teach me Japanese”, “Jarvis, interview me” for what everybody will ask you, or “Jarvis, pretend you're a bartender” for a talk to practice. “Practice the replies” is for reading aloud what the lens suggests when somebody asks you something, and “quiz me without talking” is for the plane
 - “Jarvis, what have you cost me?”: what Claude and Soniox took, by day
 
-The name can come last too: “Stop, Jarvis!” And an order can have other words than these, or come with a second one: “Jarvis, stop translating and take me to Shibuya.” What the app doesn't know, Claude reads.
+The name can come last too: “Stop, Jarvis!” And an order can have other words than these, or come with a second one: “Jarvis, stop translating and take me to Shibuya.” You can take your time: after “Jarvis, take me to the…” it waits, and asks “Where to?” What the app doesn't know, Claude reads.
 
 The glasses have no camera. For a menu, a food label or a sign, press “Read a photo” on the phone's page and take a picture. It comes in English there and on the glasses, with a warning when peanuts are on it. No warning doesn't mean that there are none. Claude reads the photo with your key, and the app doesn't keep it.
 
-Nothing needs a tap. “Jarvis, translate” starts the translation, “Jarvis, next” turns the replies and pages, “Jarvis, got it” clears a peanut warning, until they name peanuts again, and “Jarvis, stop” ends what is on. Under “Set up”, a quick tilt of the head can count as a tap too.
+Nothing needs a tap. “Jarvis, translate” starts the translation, “Jarvis, next” turns the replies and pages, “Jarvis, got it” clears a peanut warning, until they name peanuts again or another dish that often has them, and “Jarvis, stop” ends what is on. Under “Set up”, a quick tilt of the head can count as a tap too.
 
 The places in your plan are looked up ahead of time on the map services below, so that directions there start at once, also without internet. When no map knows one, Claude looks for its address on the web once, with your key.
 
@@ -52,7 +54,7 @@ When nothing comes through for a few seconds, the app asks servers of Apple and 
 
 [Install it](https://apps.mentraglass.com/open?url=https%3A%2F%2Fraw.githubusercontent.com%2FAjokin%2Fg2-app%2Fmain%2F) on a phone that has the Mentra app. It asks for your own API keys and keeps them on the phone. Twice an hour the app looks here for a newer version, and says so on the lens when there is one.
 
-The voices of the Japanese lessons are the files in `voices`. The phone fetches them once, about 20 MB, in quiet moments after the first start, and the lessons then work without internet too. Files of older versions stay here for phones that still run one.
+The Japanese voices are the files in `voices`: for the lessons, and for every sentence that the phone knows by itself. The phone fetches them once, about 53 MB, in quiet moments after the first start, and then they work without internet too. Files of older versions stay here for phones that still run one.
 
 It can miss or mishear words, including the names of foods. Never take it as a sign that something is safe to eat.
 
