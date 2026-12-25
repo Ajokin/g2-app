@@ -54,7 +54,7 @@ When nothing comes through for a few seconds, the app asks servers of Apple and 
 
 [Install it](https://apps.mentraglass.com/open?url=https%3A%2F%2Fraw.githubusercontent.com%2FAjokin%2Fg2-app%2Fmain%2F) on a phone that has the Mentra app. It asks for your own API keys and keeps them on the phone. Twice an hour the app looks here for a newer version, and says so on the lens when there is one.
 
-The Japanese voices are the files in `voices`: for the lessons, and for every sentence that the phone knows by itself. The phone fetches them once, about 53 MB, in quiet moments after the first start, and then they work without internet too. Files of older versions stay here for phones that still run one.
+The Japanese voices are the files in `voices`: for the lessons, and for every sentence that the phone knows by itself. The phone fetches them once, about 69 MB, in quiet moments after the first start, and then they work without internet too. Files of older versions stay here for phones that still run one.
 
 It can miss or mishear words, including the names of foods. Never take it as a sign that something is safe to eat.
 
