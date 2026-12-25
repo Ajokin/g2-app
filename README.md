@@ -34,7 +34,7 @@ The name can come last too: “Stop, Jarvis!” And an order can have other word
 
 The glasses have no camera. For a menu, a food label or a sign, press “Read a photo” on the phone's page and take a picture. It comes in English there and on the glasses, with a warning when peanuts are on it. No warning doesn't mean that there are none. Claude reads the photo with your key, and the app doesn't keep it.
 
-Nothing needs a tap. “Jarvis, translate” starts the translation, “Jarvis, next” turns the replies and pages, “Jarvis, got it” clears a peanut warning, and “Jarvis, stop” ends what is on. Under “Set up”, a quick tilt of the head can count as a tap too.
+Nothing needs a tap. “Jarvis, translate” starts the translation, “Jarvis, next” turns the replies and pages, “Jarvis, got it” clears a peanut warning, until they name peanuts again, and “Jarvis, stop” ends what is on. Under “Set up”, a quick tilt of the head can count as a tap too.
 
 The places in your plan are looked up ahead of time on the map services below, so that directions there start at once, also without internet. When no map knows one, Claude looks for its address on the web once, with your key.
 
