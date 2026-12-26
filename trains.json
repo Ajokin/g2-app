@@ -2,7 +2,7 @@
   "shut": [
     {
       "stations": ["Yahiro", "Keisei-Hikifune", "Oshiage", "Honjo-azumabashi", "Asakusa", "Kuramae", "Asakusabashi"],
-      "until": "2026-12-28T04:00:00+09:00"
+      "until": "2026-12-27T04:00:00+09:00"
     }
   ]
 }
