@@ -9,9 +9,11 @@ Tap the right ear to see in English what people say in Japanese, and again to st
 - “Jarvis, when's the last train?” or “what station is this?”
 - “Jarvis, how does Suica work?”, “how do I pay on the bus?” or “do I tip here?”: at once, also without internet
 - “Jarvis, how long does it take to get to Shibuya?”, and then “take me there”
-- “Jarvis, what's around here?”, and then “take me to number two”
+- “Jarvis, any suggestions?”, “where should we eat?” or “what's around here?”, and then “take me to number two”
+- “Jarvis, what can I say here?”: sentences for the kind of place that you are in, such as a ramen shop, a bar or a station
 - “Jarvis, what did they say?”: the last 15 seconds in English
 - “Jarvis, how do I ask for the check?”: the sentence to read aloud
+- “Jarvis, what does sumimasen mean?”, “what do I say when they say itadakimasu?”, “what does exit look like?” or “which button is rinse on the washing machine?”: at once, also without internet
 - “Jarvis, translate”: what the glasses hear, in both languages, and “translate for the next hour” is the same. “Translate English to Japanese”: all of your English comes in Japanese to read aloud, without a tap. Otherwise Japanese to English comes first, and only what you say to somebody Japanese goes the other way
 - “Jarvis, what can I say to a bartender?”: sentences to read aloud
 - “Jarvis, what's next today?”, “when do we have to leave?” or “where are we staying?”: at once, from your trip plan. When it's time to leave, the lens says so by itself. On the plane, “how long until we land?”
@@ -19,7 +21,7 @@ Tap the right ear to see in English what people say in Japanese, and again to st
 - “Jarvis, tell the driver to take us to the hotel”: its Japanese name to read aloud, and the address to show. “Say it for me” reads it out loud
 - “Jarvis, call 911”, “he's having an allergic reaction”, “how do I use the EpiPen?”, “he's choking” or “there's a tsunami warning”: what to do, the sentence to say, and the numbers for Japan, also without internet. You make the call yourself
 - “Jarvis, ask her where she's from” or “tell the driver to turn left”: the sentence itself, to read aloud
-- “Jarvis, what time is it at home?”, “split 12,400 yen three ways”, “how far is 800 meters?” or “when is sunset?”: at once, also without internet
+- “Jarvis, what time is it at home?”, “split 12,400 yen three ways”, “how far is 800 meters?”, “when is sunset?”, or “how much is that in dollars?” after somebody named a price: at once, also without internet
 - “Jarvis, remember our locker is number 214”
 - “Jarvis, remind me at 5 to call the hotel”
 - “Jarvis, write that down”: what somebody just said, as a note
@@ -37,11 +39,11 @@ When you ask whether somebody else can eat something, as in “Jarvis, can he ea
 
 The glasses have no camera. For a menu, a food label or a sign, press “Read a photo” on the phone's page and take a picture. It comes in English there and on the glasses, with a warning when peanuts are on it. No warning doesn't mean that there are none. Claude reads the photo with your key, and the app doesn't keep it.
 
-The phone knows the English of about 126,000 sentences that staff and people you meet say, so it's there as soon as they have said one. For everything else, Soniox takes a moment. An arrow “→” stands before what they ask you to do. In quiet moments Claude writes your answers to about 50 questions that strangers ask, from your plan and from what you told the app, so that they are ready when somebody does. It never does that for anything about food safety.
+The phone knows the English of about 141,000 sentences that staff and people you meet say, so it's there as soon as they have said one. For everything else, Soniox takes a moment. An arrow “→” stands before what they ask you to do. In quiet moments Claude writes your answers to about 50 questions that strangers ask, from your plan and from what you told the app, so that they are ready when somebody does. It never does that for anything about food safety.
 
 Nothing needs a tap. “Jarvis, translate” starts the translation, “Jarvis, next” turns the replies and pages, “Jarvis, got it” clears a peanut warning, until they name peanuts again or another dish that often has them, and “Jarvis, stop” ends what is on. Under “Set up”, a quick tilt of the head can count as a tap too.
 
-The places in your plan are looked up ahead of time on the map services below, so that directions there start at once, also without internet. When no map knows one, Claude looks for its address on the web once, with your key.
+For suggestions, the app asks a public OpenStreetMap server what there is in your block, and Claude gets the names of what is around you, but never the exact position. The places in your plan are looked up ahead of time on the map services below, so that directions there start at once, also without internet. When no map knows one, Claude looks for its address on the web once, with your key.
 
 What the glasses translate stays on the phone as text, so that you can ask about it later. Claude gets the part that a question is about, with your key. Under “What was said” you can read it, delete it, or switch that off.
 
@@ -51,13 +53,13 @@ While nothing else is on the lens, look up to see the time, the weather and what
 
 Soft and distant voices are made louder before the sound goes out, up to 24 times in a quiet room. On slow internet the sound goes out in less data, down to a sixth. To find out whether Soniox understands that, the app sends it a sentence once more in both ways, at most three times.
 
-When nothing comes through for a few seconds, the app asks servers of Apple and Mentra whether there is internet, and the lens says when there is none. Common travel sentences then still come out in Japanese, even with the phone locked. For the rest, and for Japanese into English, the iPhone translates by itself. Under “Without internet”, load the 167 MB for that once, on Wi-Fi.
+When nothing comes through for a few seconds, the app asks servers of Apple and Mentra whether there is internet, and the lens says when there is none. Common travel sentences then still come out in Japanese, even with the phone locked. For the rest, and for Japanese into English, the iPhone translates by itself. It also does that when the internet is too slow for Soniox. Under “Without internet”, load the 167 MB for that once, on Wi-Fi.
 
 A locked iPhone without internet falls asleep between two signals of the glasses, and “Jarvis” with it. When the app notices that, it asks for the phone's exact position for a while. That keeps the phone awake, and takes some of its battery.
 
 [Install it](https://apps.mentraglass.com/open?url=https%3A%2F%2Fraw.githubusercontent.com%2FAjokin%2Fg2-app%2Fmain%2F) on a phone that has the Mentra app. It asks for your own API keys and keeps them on the phone. Twice an hour the app looks here for a newer version, and says so on the lens when there is one. It also reads `trains.json` here, a list of train lines that are shut for a while, and leaves them out of the ways it names.
 
-The Japanese voices are the files in `voices`: for the lessons, and for every sentence that the phone knows by itself. The phone fetches them once, about 105 MB, in quiet moments after the first start, and then they work without internet too. Files of older versions stay here for phones that still run one.
+The Japanese voices are the files in `voices`: for the lessons, and for every sentence that the phone knows by itself. The phone fetches them once, about 110 MB, in quiet moments after the first start, and then they work without internet too. Files of older versions stay here for phones that still run one.
 
 It can miss or mishear words, including the names of foods. Never take it as a sign that something is safe to eat.
 
