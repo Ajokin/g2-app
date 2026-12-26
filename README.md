@@ -24,7 +24,7 @@ Tap the right ear to see in English what people say in Japanese, and again to st
 - “Jarvis, remind me at 5 to call the hotel”
 - “Jarvis, write that down”: what somebody just said, as a note
 - “Jarvis, what was that place they told us about this morning?”: from what was said while the glasses translated
-- “Jarvis, say it for me”, and the phone speaks the Japanese on the lens. “Say it slower” is for saying it after the phone
+- “Jarvis, say it for me”, and the phone speaks the Japanese on the lens. “Say it slower” is for saying it after the phone. When they only look puzzled at what you just read, “Jarvis, again” has the phone say it. When they ask “Huh?”, it comes back on the lens by itself
 - “Jarvis, ring my phone”, until you say “found it”
 - “Jarvis, start my speech”: a text of your own, which goes on as you read it aloud
 - “Jarvis, lower screen”, “raise screen”, “move it left” or “back to normal”, and the text goes where you can read it
@@ -37,7 +37,7 @@ When you ask whether somebody else can eat something, as in “Jarvis, can he ea
 
 The glasses have no camera. For a menu, a food label or a sign, press “Read a photo” on the phone's page and take a picture. It comes in English there and on the glasses, with a warning when peanuts are on it. No warning doesn't mean that there are none. Claude reads the photo with your key, and the app doesn't keep it.
 
-The phone knows the English of about 84,000 sentences that staff and people you meet say, so it's there as soon as they have said one. For everything else, Soniox takes a moment. An arrow “→” stands before what they ask you to do. In quiet moments Claude writes your answers to about 50 questions that strangers ask, from your plan and from what you told the app, so that they are ready when somebody does. It never does that for anything about food safety.
+The phone knows the English of about 126,000 sentences that staff and people you meet say, so it's there as soon as they have said one. For everything else, Soniox takes a moment. An arrow “→” stands before what they ask you to do. In quiet moments Claude writes your answers to about 50 questions that strangers ask, from your plan and from what you told the app, so that they are ready when somebody does. It never does that for anything about food safety.
 
 Nothing needs a tap. “Jarvis, translate” starts the translation, “Jarvis, next” turns the replies and pages, “Jarvis, got it” clears a peanut warning, until they name peanuts again or another dish that often has them, and “Jarvis, stop” ends what is on. Under “Set up”, a quick tilt of the head can count as a tap too.
 
@@ -49,13 +49,15 @@ Two listen for the name, also while it translates: Mentra's English model on the
 
 While nothing else is on the lens, look up to see the time, the weather and what is next today. About a minute after the glasses come off, it stops listening in Japanese until they are back on. When the glasses are out of reach, the phone's page says when and where it last had them.
 
-On slow internet the sound goes out in less data, down to a sixth. To find out whether Soniox understands that, the app sends it a sentence once more in both ways, at most three times.
+Soft and distant voices are made louder before the sound goes out, up to 24 times in a quiet room. On slow internet the sound goes out in less data, down to a sixth. To find out whether Soniox understands that, the app sends it a sentence once more in both ways, at most three times.
 
 When nothing comes through for a few seconds, the app asks servers of Apple and Mentra whether there is internet, and the lens says when there is none. Common travel sentences then still come out in Japanese, even with the phone locked. For the rest, and for Japanese into English, the iPhone translates by itself. Under “Without internet”, load the 167 MB for that once, on Wi-Fi.
 
+A locked iPhone without internet falls asleep between two signals of the glasses, and “Jarvis” with it. When the app notices that, it asks for the phone's exact position for a while. That keeps the phone awake, and takes some of its battery.
+
 [Install it](https://apps.mentraglass.com/open?url=https%3A%2F%2Fraw.githubusercontent.com%2FAjokin%2Fg2-app%2Fmain%2F) on a phone that has the Mentra app. It asks for your own API keys and keeps them on the phone. Twice an hour the app looks here for a newer version, and says so on the lens when there is one. It also reads `trains.json` here, a list of train lines that are shut for a while, and leaves them out of the ways it names.
 
-The Japanese voices are the files in `voices`: for the lessons, and for every sentence that the phone knows by itself. The phone fetches them once, about 93 MB, in quiet moments after the first start, and then they work without internet too. Files of older versions stay here for phones that still run one.
+The Japanese voices are the files in `voices`: for the lessons, and for every sentence that the phone knows by itself. The phone fetches them once, about 105 MB, in quiet moments after the first start, and then they work without internet too. Files of older versions stay here for phones that still run one.
 
 It can miss or mishear words, including the names of foods. Never take it as a sign that something is safe to eat.
 
