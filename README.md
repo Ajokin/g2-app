@@ -28,7 +28,7 @@ Tap the right ear to see in English what people say in Japanese, and again to st
 - “Jarvis, ring my phone”, until you say “found it”
 - “Jarvis, start my speech”: a text of your own, which goes on as you read it aloud
 - “Jarvis, lower screen”, “raise screen”, “move it left” or “back to normal”, and the text goes where you can read it
-- “Jarvis, teach me Japanese”, “Jarvis, interview me” for what everybody will ask you, or “Jarvis, pretend you're a bartender” for a talk to practice. “Practice the replies” is for reading aloud what the lens suggests when somebody asks you something, and “quiz me without talking” is for the plane
+- “Jarvis, teach me Japanese”, “teach me hiragana”, “practice grammar”, “Jarvis, interview me” for what everybody will ask you, or “Jarvis, pretend you're a bartender” for a talk to practice. “Practice the replies” is for reading aloud what the lens suggests when somebody asks you something, and “quiz me without talking” is for the plane
 - “Jarvis, what have you cost me?”: what Claude and Soniox took, by day
 
 The name can come last too: “Stop, Jarvis!” And an order can have other words than these, or come with a second one: “Jarvis, stop translating and take me to Shibuya.” You can take your time: after “Jarvis, take me to the…” it waits, and asks “Where to?” What the app doesn't know, Claude reads.
@@ -49,9 +49,9 @@ On slow internet the sound goes out in less data, down to a sixth. To find out w
 
 When nothing comes through for a few seconds, the app asks servers of Apple and Mentra whether there is internet, and the lens says when there is none. Common travel sentences then still come out in Japanese, even with the phone locked. For the rest, and for Japanese into English, the iPhone translates by itself. Under “Without internet”, load the 167 MB for that once, on Wi-Fi.
 
-[Install it](https://apps.mentraglass.com/open?url=https%3A%2F%2Fraw.githubusercontent.com%2FAjokin%2Fg2-app%2Fmain%2F) on a phone that has the Mentra app. It asks for your own API keys and keeps them on the phone. Twice an hour the app looks here for a newer version, and says so on the lens when there is one.
+[Install it](https://apps.mentraglass.com/open?url=https%3A%2F%2Fraw.githubusercontent.com%2FAjokin%2Fg2-app%2Fmain%2F) on a phone that has the Mentra app. It asks for your own API keys and keeps them on the phone. Twice an hour the app looks here for a newer version, and says so on the lens when there is one. It also reads `trains.json` here, a list of train lines that are shut for a while, and leaves them out of the ways it names.
 
-The Japanese voices are the files in `voices`: for the lessons, and for every sentence that the phone knows by itself. The phone fetches them once, about 87 MB, in quiet moments after the first start, and then they work without internet too. Files of older versions stay here for phones that still run one.
+The Japanese voices are the files in `voices`: for the lessons, and for every sentence that the phone knows by itself. The phone fetches them once, about 93 MB, in quiet moments after the first start, and then they work without internet too. Files of older versions stay here for phones that still run one.
 
 It can miss or mishear words, including the names of foods. Never take it as a sign that something is safe to eat.
 
