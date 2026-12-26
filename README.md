@@ -33,6 +33,8 @@ Tap the right ear to see in English what people say in Japanese, and again to st
 
 The name can come last too: “Stop, Jarvis!” And an order can have other words than these, or come with a second one: “Jarvis, stop translating and take me to Shibuya.” You can take your time: after “Jarvis, take me to the…” it waits, and asks “Where to?” What the app doesn't know, Claude reads.
 
+When you ask whether somebody else can eat something, as in “Jarvis, can he eat this now?”, the Japanese asks first whether there are peanuts in it. Word for word it would only ask for leave, and a yes to that says nothing about an allergy.
+
 The glasses have no camera. For a menu, a food label or a sign, press “Read a photo” on the phone's page and take a picture. It comes in English there and on the glasses, with a warning when peanuts are on it. No warning doesn't mean that there are none. Claude reads the photo with your key, and the app doesn't keep it.
 
 The phone knows the English of about 84,000 sentences that staff and people you meet say, so it's there as soon as they have said one. For everything else, Soniox takes a moment. An arrow “→” stands before what they ask you to do. In quiet moments Claude writes your answers to about 50 questions that strangers ask, from your plan and from what you told the app, so that they are ready when somebody does. It never does that for anything about food safety.
