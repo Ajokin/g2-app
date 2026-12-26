@@ -1,6 +1,6 @@
 # G2 travel
 
-The finished build of a miniapp for the free [Mentra app](https://mentraglass.com). On smart glasses it shows live Japanese to English, turns what you say in English into Japanese to read aloud, leads you there on foot and by train, keeps your trip plan and your notes, and teaches you Japanese. It also puts Tagalog and simple Visaya into English.
+The finished build of a miniapp for the free [Mentra app](https://mentraglass.com). On smart glasses it shows live Japanese to English, turns what you say in English into Japanese to read aloud, leads you there on foot and by train, keeps your trip plan and your notes, and teaches you Japanese.
 
 Tap the right ear to see in English what people say in Japanese, and again to stop. While the app waits for “Jarvis”, that covers the eight seconds before the tap too. Tap the left ear to say something in English and read it aloud in Japanese. After either tap it hears both languages, and switches between them by itself. Say “Jarvis” for everything else, such as:
 
@@ -12,8 +12,7 @@ Tap the right ear to see in English what people say in Japanese, and again to st
 - “Jarvis, what's around here?”, and then “take me to number two”
 - “Jarvis, what did they say?”: the last 15 seconds in English
 - “Jarvis, how do I ask for the check?”: the sentence to read aloud
-- “Jarvis, translate”: what the glasses hear, in both languages, and “translate for the next hour” is the same. “Translate English to Japanese”: all of your English comes in Japanese to read aloud, without a tap
-- “Jarvis, translate Tagalog” or “translate Visaya”
+- “Jarvis, translate”: what the glasses hear, in both languages, and “translate for the next hour” is the same. “Translate English to Japanese”: all of your English comes in Japanese to read aloud, without a tap. Otherwise Japanese to English comes first, and only what you say to somebody Japanese goes the other way
 - “Jarvis, what can I say to a bartender?”: sentences to read aloud
 - “Jarvis, what's next today?”, “when do we have to leave?” or “where are we staying?”: at once, from your trip plan. When it's time to leave, the lens says so by itself. On the plane, “how long until we land?”
 - “Jarvis, move dinner to 8”, “add golf on Friday at 10 to my plan” or “our hotel is the Hotel Kaga until Friday” changes the plan, and “undo” takes it back
@@ -44,8 +43,6 @@ What the glasses translate stays on the phone as text, so that you can ask about
 
 Two listen for the name, also while it translates: Mentra's English model on the phone, and, while somebody talks near the glasses, Soniox with your key. If nobody can hear it, the lens says so. A switch under “Set up” leaves Soniox out of it.
 
-For Visaya, Google's Gemini can listen in place of Soniox, which doesn't know that language. It only does with a Google key of yours, and only while you translate Visaya.
-
 While nothing else is on the lens, look up to see the time, the weather and what is next today. About a minute after the glasses come off, it stops listening in Japanese until they are back on. When the glasses are out of reach, the phone's page says when and where it last had them.
 
 On slow internet the sound goes out in less data, down to a sixth. To find out whether Soniox understands that, the app sends it a sentence once more in both ways, at most three times.
@@ -54,7 +51,7 @@ When nothing comes through for a few seconds, the app asks servers of Apple and 
 
 [Install it](https://apps.mentraglass.com/open?url=https%3A%2F%2Fraw.githubusercontent.com%2FAjokin%2Fg2-app%2Fmain%2F) on a phone that has the Mentra app. It asks for your own API keys and keeps them on the phone. Twice an hour the app looks here for a newer version, and says so on the lens when there is one.
 
-The Japanese voices are the files in `voices`: for the lessons, and for every sentence that the phone knows by itself. The phone fetches them once, about 71 MB, in quiet moments after the first start, and then they work without internet too. Files of older versions stay here for phones that still run one.
+The Japanese voices are the files in `voices`: for the lessons, and for every sentence that the phone knows by itself. The phone fetches them once, about 87 MB, in quiet moments after the first start, and then they work without internet too. Files of older versions stay here for phones that still run one.
 
 It can miss or mishear words, including the names of foods. Never take it as a sign that something is safe to eat.
 
