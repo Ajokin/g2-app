@@ -35,7 +35,7 @@ The name can come last too: “Stop, Jarvis!” And an order can have other word
 
 The glasses have no camera. For a menu, a food label or a sign, press “Read a photo” on the phone's page and take a picture. It comes in English there and on the glasses, with a warning when peanuts are on it. No warning doesn't mean that there are none. Claude reads the photo with your key, and the app doesn't keep it.
 
-The phone knows the English of about 77,000 sentences that staff and people you meet say, so it's there as soon as they have said one. For everything else, Soniox takes a moment. An arrow “→” stands before what they ask you to do. In quiet moments Claude writes your answers to about 50 questions that strangers ask, from your plan and from what you told the app, so that they are ready when somebody does. It never does that for anything about food safety.
+The phone knows the English of about 84,000 sentences that staff and people you meet say, so it's there as soon as they have said one. For everything else, Soniox takes a moment. An arrow “→” stands before what they ask you to do. In quiet moments Claude writes your answers to about 50 questions that strangers ask, from your plan and from what you told the app, so that they are ready when somebody does. It never does that for anything about food safety.
 
 Nothing needs a tap. “Jarvis, translate” starts the translation, “Jarvis, next” turns the replies and pages, “Jarvis, got it” clears a peanut warning, until they name peanuts again or another dish that often has them, and “Jarvis, stop” ends what is on. Under “Set up”, a quick tilt of the head can count as a tap too.
 
