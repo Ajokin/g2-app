@@ -4,7 +4,7 @@ The finished build of a miniapp for the free [Mentra app](https://mentraglass.co
 
 Tap the right ear to see in English what people say in Japanese, and again to stop. While the app waits for “Jarvis”, that covers the eight seconds before the tap too. English around you stays off the lens, except for English words in a Japanese sentence and any talk of peanuts. Tap the left ear to say something in English and read it aloud in Japanese. Say “Jarvis” for everything else, such as:
 
-- “Jarvis, get me to Shibuya”: the way on foot and by train, with the line, the stops that are left, and a soft ring before yours. “Jarvis, turn off navigation” ends it
+- “Jarvis, get me to Shibuya”: the way on foot and by train, with the line, the stops that are left, and a soft ring before yours. On foot, a small map next to that shows you, the way ahead and where you're going, and “Jarvis, hide the map” leaves the directions. “Jarvis, turn off navigation” ends it all
 - “Jarvis, nearest convenience store”, “nearest bar”, “find a restroom”, “I need cash” or “where can I buy an umbrella?”: also without internet
 - “Jarvis, when's the last train?” or “what station is this?”
 - “Jarvis, how does Suica work?”, “how do I pay on the bus?” or “do I tip here?”: at once, also without internet
@@ -50,7 +50,7 @@ What the glasses translate stays on the phone as text, so that you can ask about
 
 Two listen for the name, also while it translates: Mentra's English model on the phone, and, while somebody talks near the glasses, Soniox with your key. A small third one on the phone only brings the sign on the lens sooner. If nobody can hear it, the lens says so. A switch under “Set up” leaves Soniox out of it.
 
-While nothing else is on the lens, look up to see the time, the weather and what is next today. About a minute after the glasses come off, it stops listening in Japanese until they are back on. When the glasses are out of reach, the phone's page says when and where it last had them. When they are connected but show nothing and hear nothing, the app tries again every half minute, and the page says how to restart them.
+While nothing is going on, only the time stays on the lens, because each lit dot takes battery. Look up to see the weather and what is next today. The app writes down what each percent of the glasses' battery went into, in numbers. About a minute after the glasses come off, it stops listening in Japanese until they are back on. When the glasses are out of reach, the phone's page says when and where it last had them. When they are connected but show nothing and hear nothing, the app tries again every half minute, and the page says how to restart them.
 
 Soft and distant voices are made louder before the sound goes out, up to 24 times in a quiet room. On slow internet the sound goes out in less data, down to a sixth. To find out whether Soniox understands that, the app sends it a sentence once more in both ways, at most three times.
 
@@ -60,7 +60,7 @@ A locked iPhone falls asleep between two signals of the glasses, and “Jarvis�
 
 [Install it](https://apps.mentraglass.com/open?url=https%3A%2F%2Fraw.githubusercontent.com%2FAjokin%2Fg2-app%2Fmain%2F) on a phone that has the Mentra app. It asks for your own API keys and keeps them on the phone. Twice an hour the app looks here for a newer version, and says so on the lens when there is one. It also reads `trains.json` here, a list of train lines that are shut for a while, and leaves them out of the ways it names.
 
-The Japanese voices are the files in `voices`: for the lessons, and for every sentence that the phone knows by itself. The phone fetches them once, about 117 MB, in quiet moments after the first start, and then they work without internet too. Its list of restaurants, bars and shops is in `towns`, 8 MB, and comes the same way, with what is closest to you first. Files of older versions stay here for phones that still run one.
+The Japanese voices are the files in `voices`: for the lessons, and for every sentence that the phone knows by itself. The phone fetches them once, about 117 MB, in quiet moments after the first start, and then they work without internet too. Its list of restaurants, bars and shops is in `towns`, 8 MB, and comes the same way, with what is closest to you first. Three more lists come before them, 2.7 MB together, so that updates of the app itself stay small: the English of common sentences in `lines`, the shops of 81 chains in `shops`, and how Japanese words are read in `words`. Files of older versions stay here for phones that still run one.
 
 It can miss or mishear words, including the names of foods. Never take it as a sign that something is safe to eat.
 
