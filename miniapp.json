@@ -1,6 +1,6 @@
 {
   "packageName": "com.githubusercontent.raw.ajokin.g2travel",
-  "version": "0.25.0",
+  "version": "0.26.0",
   "minHostVersion": "3.5.0",
   "name": "G2 travel",
   "description": "Live Japanese to English on the glasses, a peanut warning, what you want to say in Japanese to read aloud, walking directions, and your trip plan.",
@@ -39,7 +39,7 @@
   ],
   "icon": "icon.png",
   "bundle": {
-    "url": "g2-travel-0.25.0-cb891e5-ccda3315.zip",
-    "sha256": "ccda3315b2f008c24b581d45b4c855d6ba083373ea1a474f48aa759ced24e1fc"
+    "url": "g2-travel-0.26.0-0c643a4-b3bead71.zip",
+    "sha256": "b3bead71a9190c7baa33a8ea559247d1bc7c26cd55c3e38be990782fee2559b8"
   }
 }
